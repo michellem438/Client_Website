@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quinn's Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="nav-container">
+      <a href="#top" class="logo">QUINN</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#goals">Big Goals</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#values">What Matters</a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="top" class="container">
+
+    <!-- Profile Header & Picture Space -->
+    <header class="profile-header">
+      <div class="photo-box">
+        <!-- Put Quinn's photo in the same folder and change src="" to src="quinn.jpg" -->
+        <img id="profileImg" src="" alt="Quinn's Profile Picture" />
+        <div id="placeholderText" class="photo-placeholder">
+          Quinn's Photo<br>(150 x 150)
+        </div>
+      </div>
+
+      <label class="upload-btn">
+        Add Photo
+        <input type="file" accept="image/*" onchange="previewPhoto(event)" hidden />
+      </label>
+
+      <h1>Quinn</h1>
+      <p class="tagline">
+        Youngest brother, basketball player, and gamer who wakes up looking forward to having a good day.
+      </p>
+
+      <div class="badges">
+        <span class="badge">Nice</span>
+        <span class="badge">Helpful</span>
+        <span class="badge">Funny (7/10)</span>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <h2 id="about">About Quinn</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Family & Pets</h3>
+        <p>Youngest brother in his family. Currently doesn't have any pets.</p>
+      </div>
+      <div class="card">
+        <h3>Routine & Pet Peeve</h3>
+        <p>Goes to bed at <strong>11:00 PM</strong>. His biggest pet peeve is <strong>being late</strong>.</p>
+      </div>
+      <div class="card">
+        <h3>Hanging Out</h3>
+        <p>Loves being around friends, playing sports, and playing video games with family and classmates.</p>
+      </div>
+      <div class="card">
+        <h3>House Rules</h3>
+        <p><strong>Toss out:</strong> No phone past 10:00 PM.<br><strong>Add:</strong> Being able to go out places with friends.</p>
+      </div>
+    </div>
+
+    <!-- Big Goals Section -->
+    <h2 id="goals">Big Goals</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Dream Job & 5-Year Plan</h3>
+        <p>Playing in the <strong>NBA</strong> or working a <strong>computer job</strong>.</p>
+      </div>
+      <div class="card">
+        <h3>Dream Car</h3>
+        <p><strong>Lamborghini</strong></p>
+      </div>
+      <div class="card">
+        <h3>Wants, Never Asks For</h3>
+        <p>A <strong>mansion</strong></p>
+      </div>
+      <div class="card">
+        <h3>Dream Travel</h3>
+        <p><strong>Guyana</strong></p>
+      </div>
+    </div>
+
+    <!-- Favorites & Superpowers Section -->
+    <h2 id="favorites">Favorites & Superpowers</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Fictional Character</h3>
+        <p><strong>Spider-Man</strong></p>
+      </div>
+      <div class="card">
+        <h3>Superpower</h3>
+        <p><strong>Teleportation</strong></p>
+      </div>
+      <div class="card">
+        <h3>Swap Lives for a Day</h3>
+        <p><strong>LeBron James</strong> (because he's rich)</p>
+      </div>
+      <div class="card">
+        <h3>Special Occasion Meal</h3>
+        <p><strong>Pasta</strong></p>
+      </div>
+      <div class="card">
+        <h3>Fort Building Material</h3>
+        <p><strong>Pillows</strong></p>
+      </div>
+    </div>
+
+    <!-- What Matters Most Section -->
+    <h2 id="values">What Matters Most</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Always Makes Him Smile</h3>
+        <p>His mom</p>
+      </div>
+      <div class="card">
+        <h3>Feels Loved & Thankful</h3>
+        <p>Being appreciated by friends and family</p>
+      </div>
+      <div class="card">
+        <h3>Can't Live Without</h3>
+        <p>Friends, family, and sports</p>
+      </div>
+    </div>
+
+    <footer>
+      Classmate Spotlight Project • Built for Quinn
+    </footer>
+
+  </div>
+
+  <script>
+    function previewPhoto(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const img = document.getElementById('profileImg');
+      const placeholder = document.getElementById('placeholderText');
+
+      img.src = URL.createObjectURL(file);
+      img.style.display = 'block';
+      placeholder.style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
