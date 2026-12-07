@@ -26,17 +26,9 @@
     <!-- Profile Header & Picture Space -->
     <header class="profile-header">
       <div class="photo-box">
-        <!-- Put Quinn's photo in the same folder and change src="" to src="quinn.jpg" -->
-        <img id="profileImg" src="" alt="Quinn's Profile Picture" />
-        <div id="placeholderText" class="photo-placeholder">
-          Quinn's Photo<br>(150 x 150)
-        </div>
+        <!-- Put Quinn's photo in the same folder and type the file name inside src="" (example: src="quinn.jpg") -->
+        <img src="IMG_9428.jpeg" alt="Quinn's Profile Picture" style="display: block;" />
       </div>
-
-      <label class="upload-btn">
-        Add Photo
-        <input type="file" accept="image/*" onchange="previewPhoto(event)" hidden />
-      </label>
 
       <h1>Quinn</h1>
       <p class="tagline">
@@ -139,20 +131,6 @@
     </footer>
 
   </div>
-
-  <script>
-    function previewPhoto(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-
-      const img = document.getElementById('profileImg');
-      const placeholder = document.getElementById('placeholderText');
-
-      img.src = URL.createObjectURL(file);
-      img.style.display = 'block';
-      placeholder.style.display = 'none';
-    }
-  </script>
 
 </body>
 </html>
